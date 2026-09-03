@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap">
+  <style>
+    body {
+      margin: 0;
+      background: #0b0b0d;
+      color: #e4e4e7;
+      font-family: "Geist", system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: #e4e4e7; text-decoration: none; }
+    a:hover { color: #34d399; }
+    p { margin: 0; }
+  </style>
+</helmet>
+
+<div style="width: 880px; background: #0b0b0d; color: #e4e4e7; padding: 40px; box-sizing: border-box">
+  <div style="display: flex; flex-direction: column; gap: 44px">
+
+    <div style="display: flex; align-items: center; gap: 16px">
+      <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5)">Sistema tipográfico y color</span>
+      <span style="flex-grow: 1; height: 1px; background: rgba(255,255,255,0.1)"></span>
+    </div>
+
+    <!-- GEIST · DISPLAY -->
+    <div style="display: flex; flex-direction: column; gap: 18px">
+      <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #34d399">Outfit · display</span>
+      <div style="display: grid; grid-template-columns: 152px 1fr; gap: 16px 24px; align-items: baseline">
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">60 / 600 / -.045em</span>
+        <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 60px; font-weight: 600; line-height: 1; letter-spacing: -0.045em">Rogelio Zuriaga</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">52 / 600 / -.05em</span>
+        <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 52px; font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: #34d399">1.º</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">32 / 500 / -.03em</span>
+        <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 32px; font-weight: 500; line-height: 1.15; letter-spacing: -0.03em">Apertura de sección</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">26 / 500 / -.03em</span>
+        <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 26px; font-weight: 500; letter-spacing: -0.03em">Nombre de proyecto</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">22 / 500 / -.02em</span>
+        <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 22px; font-weight: 500; letter-spacing: -0.02em">Título de trayectoria</p>
+      </div>
+    </div>
+
+    <!-- GEIST · CUERPO -->
+    <div style="display: flex; flex-direction: column; gap: 18px">
+      <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #34d399">Geist · cuerpo</span>
+      <div style="display: grid; grid-template-columns: 152px 1fr; gap: 14px 24px; align-items: baseline">
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">18 / 1.7 / 70%</span>
+        <p style="font-size: 18px; line-height: 1.7; color: rgba(255,255,255,0.7)">Resumen de portada, la única vez que el cuerpo sube a 18.</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">16 / 1.65 / 70%</span>
+        <p style="font-size: 16px; line-height: 1.65; color: rgba(255,255,255,0.7)">Descripción de proyecto y de experiencia.</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">15 / 1.65 / 70%</span>
+        <p style="font-size: 15px; line-height: 1.65; color: rgba(255,255,255,0.7)">Detalle secundario dentro de una entrada.</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">14 / 50%</span>
+        <p style="font-size: 14px; color: rgba(255,255,255,0.5)">Institución, lugar y otros datos de apoyo.</p>
+      </div>
+    </div>
+
+    <!-- GEIST MONO · METADATOS -->
+    <div style="display: flex; flex-direction: column; gap: 18px">
+      <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #34d399">Geist Mono · metadatos</span>
+      <div style="display: grid; grid-template-columns: 152px 1fr; gap: 14px 24px; align-items: baseline">
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">12 / .1em / alta</span>
+        <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5)">Etiqueta de sección</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">14 / 50%</span>
+        <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: rgba(255,255,255,0.5)">2023 — Presente · 2026 · 2025</p>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">12 / acento</span>
+        <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #34d399">[DATO PENDIENTE]</p>
+      </div>
+      <p style="max-width: 62ch; font-size: 14px; line-height: 1.65; color: rgba(255,255,255,0.5); text-wrap: pretty">La monoespaciada sostiene fechas, etiquetas de sección, marcadores y el pie de página: son los datos que se leen en columna y agradecen el ancho fijo.</p>
+    </div>
+
+    <!-- COLOR -->
+    <div style="display: flex; flex-direction: column; gap: 18px">
+      <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #34d399">Color · sin cambios respecto al sitio actual</span>
+      <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 56px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: #0b0b0d"></div>
+          <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; line-height: 1.5; color: rgba(255,255,255,0.5)">#0b0b0d<br>fondo</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 56px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: #e4e4e7"></div>
+          <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; line-height: 1.5; color: rgba(255,255,255,0.5)">#e4e4e7<br>texto</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 56px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: #34d399"></div>
+          <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; line-height: 1.5; color: rgba(255,255,255,0.5)">#34d399<br>acento</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 56px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.5)"></div>
+          <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; line-height: 1.5; color: rgba(255,255,255,0.5)">blanco 50%<br>tenue</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 56px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.1)"></div>
+          <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; line-height: 1.5; color: rgba(255,255,255,0.5)">blanco 10%<br>bordes</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":880,"height":1180}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap">
+  <style>
+    body {
+      margin: 0;
+      background: #0b0b0d;
+      color: #e4e4e7;
+      font-family: "Geist", system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: #e4e4e7; text-decoration: none; }
+    a:hover { color: #34d399; }
+    p { margin: 0; }
+  </style>
+</helmet>
+
+<div style="width: 390px; background: #0b0b0d; color: #e4e4e7; overflow: hidden">
+
+  <div style="position: relative; height: 340px; overflow: hidden">
+    <div style="position: absolute; inset: 0; background-color: #0d0d10; background-image: radial-gradient(ellipse 80% 70% at 32% 58%, rgba(52,211,153,0.9), rgba(52,211,153,0) 62%), radial-gradient(ellipse 60% 55% at 74% 32%, rgba(52,211,153,0.45), rgba(52,211,153,0) 68%)"></div>
+    <div style="position: absolute; inset: 0; background-image: radial-gradient(circle at center, #0b0b0d 1.15px, rgba(11,11,13,0) 1.25px); background-size: 3px 3px"></div>
+    <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(11,11,13,0.15), rgba(11,11,13,0.55))"></div>
+
+    <div style="position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px">
+      <div style="display: flex; align-items: center; gap: 6px; border-radius: 9999px; padding: 10px 16px; background: rgba(0,0,0,0.42); backdrop-filter: blur(12px)">
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px">Rogelio</span>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #34d399">Zuriaga</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px">
+        <button type="button" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 9999px; background: rgba(0,0,0,0.42); backdrop-filter: blur(12px); color: #e4e4e7; cursor: pointer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+        </button>
+        <button type="button" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 9999px; background: rgba(0,0,0,0.42); backdrop-filter: blur(12px); color: #e4e4e7; cursor: pointer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding: 0 20px 64px">
+
+    <div style="position: relative; margin-top: -56px; width: 112px; height: 112px; border: 4px solid #0b0b0d; border-radius: 9999px; overflow: hidden; background: #101013">
+      <img src="roger.jpg" alt="Retrato de Angel Rogelio Zuriaga Reza" style="width: 100%; height: 100%; object-fit: cover; display: block">
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 24px">
+      <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 38px; font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; color: #ffffff">Rogelio Zuriaga</p>
+      <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 1.6; color: rgba(255,255,255,0.5)">Ingeniería en Computación · Backend<br>Toluca, México</p>
+      <div style="display: flex; align-items: center; gap: 10px">
+        <span style="width: 7px; height: 7px; border-radius: 9999px; background: #34d399; box-shadow: 0 0 0 4px rgba(52,211,153,0.16)"></span>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #34d399">Disponible para prácticas</span>
+      </div>
+    </div>
+
+    <p style="margin-top: 28px; font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.7); text-wrap: pretty">Estudiante de Ingeniería en Computación en la UAEMéx, enfocado en desarrollo backend: arquitectura orientada a objetos, bases de datos relacionales y sistemas pensados para el uso real. Me interesa el punto donde el software bien estructurado deja de ser un ejercicio y se vuelve una herramienta que alguien usa todos los días.</p>
+
+    <!-- 01 TRAYECTORIA -->
+    <div style="margin-top: 64px">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px">
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #34d399">01</span>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5)">Trayectoria</span>
+        <span style="flex-grow: 1; height: 1px; background: rgba(255,255,255,0.1)"></span>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <img src="uaemex.png" alt="Escudo de la Universidad Autónoma del Estado de México" style="height: 64px; width: auto; display: block; margin-bottom: 6px">
+          <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: rgba(255,255,255,0.5)">2023 — Presente</span>
+          <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 20px; font-weight: 500; line-height: 1.2; letter-spacing: -0.02em">Ingeniería en Computación</p>
+          <p style="font-size: 13px; line-height: 1.5; color: rgba(255,255,255,0.5)">Universidad Autónoma del Estado de México · Toluca</p>
+          <p style="font-size: 15px; line-height: 1.65; color: rgba(255,255,255,0.7); text-wrap: pretty">Graduación esperada en 2028. Enfoque en desarrollo backend, programación orientada a objetos y patrones de diseño.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: rgba(255,255,255,0.5)">2020 — 2023</span>
+          <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 20px; font-weight: 500; line-height: 1.2; letter-spacing: -0.02em">Técnico en Informática</p>
+          <p style="font-size: 13px; line-height: 1.5; color: rgba(255,255,255,0.5)">CBT No. 4 Toluca</p>
+          <p style="font-size: 15px; line-height: 1.65; color: rgba(255,255,255,0.7); text-wrap: pretty">Formación técnica en informática: fundamentos de programación, redes y soporte.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 02 EXPERIENCIA (variante B) -->
+    <div style="margin-top: 64px">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px">
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #34d399">02</span>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5)">Experiencia y liderazgo</span>
+        <span style="flex-grow: 1; height: 1px; background: rgba(255,255,255,0.1)"></span>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <div style="position: relative; height: 220px; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden">
+          <img src="ieee.jpg" alt="Rogelio con integrantes de una rama estudiantil del IEEE" style="width: 100%; height: 100%; object-fit: cover; object-position: center 44%; display: block">
+          <div style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(11,11,13,0.88), rgba(11,11,13,0.05) 58%)"></div>
+          <div style="position: absolute; left: 16px; right: 16px; bottom: 14px; display: flex; flex-direction: column; gap: 8px">
+            <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; align-self: flex-start; border-radius: 9999px; padding: 6px 12px; background: rgba(52,211,153,0.16); font-size: 11px; color: #34d399">[DESDE — HASTA]</span>
+            <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; line-height: 1.5; color: rgba(255,255,255,0.65)">Encuentro con la rama estudiantil de UAM Lerma.</p>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 24px; font-weight: 500; line-height: 1.2; letter-spacing: -0.03em">Vicepresidente de la Rama Estudiantil IEEE</p>
+          <p style="font-size: 13px; line-height: 1.5; color: rgba(255,255,255,0.5)">Universidad Autónoma del Estado de México</p>
+          <p style="font-size: 15px; line-height: 1.65; color: rgba(255,255,255,0.7); text-wrap: pretty">Un espacio para impulsar el trabajo en equipo y el desarrollo tecnológico dentro de la facultad, y para acercar a más estudiantes a la comunidad técnica que hay alrededor del IEEE.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 PROYECTOS -->
+    <div style="margin-top: 64px">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px">
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #34d399">03</span>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5)">Proyectos</span>
+        <span style="flex-grow: 1; height: 1px; background: rgba(255,255,255,0.1)"></span>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 40px">
+
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <div style="aspect-ratio: 16 / 9; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden">
+            <img src="semilla.jpg" alt="Interfaz de Semilla: quiz con pistas de IA y biblioteca de libros de texto" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block">
+          </div>
+          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px">
+            <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 22px; font-weight: 500; letter-spacing: -0.03em">Semilla</p>
+            <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: rgba(255,255,255,0.5)">2026</span>
+          </div>
+          <p style="font-size: 13px; font-weight: 500; color: rgba(52,211,153,0.9)">2.º lugar · U-Hacks, UPIITA-IPN</p>
+          <p style="font-size: 15px; line-height: 1.65; color: rgba(255,255,255,0.7); text-wrap: pretty">Plataforma educativa con IA para telesecundarias mexicanas sobre stack de Microsoft Azure. Retroalimentación por pregunta con Azure OpenAI (GPT-4o) que nombra la confusión del alumno e invita a reintentar sin penalizar el error, y seguridad a nivel de fila para datos sensibles (CURP, RFC) en cuatro roles de usuario.</p>
+          <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 2px">
+            <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.02em; color: rgba(255,255,255,0.5)">TypeScript · Azure · GPT-4o</p>
+            <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #34d399">[ENLACE AL REPOSITORIO]</span>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <div style="aspect-ratio: 16 / 9; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden">
+            <img src="tryon.jpg" alt="Catálogo de Try-On con prendas de segunda mano y sus precios" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block">
+          </div>
+          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px">
+            <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 22px; font-weight: 500; letter-spacing: -0.03em">Try-On</p>
+            <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: rgba(255,255,255,0.5)">2025</span>
+          </div>
+          <p style="font-size: 13px; font-weight: 500; color: rgba(52,211,153,0.9)">1.er lugar · Poli-Hacks, UPIITA-IPN</p>
+          <p style="font-size: 15px; line-height: 1.65; color: rgba(255,255,255,0.7); text-wrap: pretty">Marketplace de moda de segunda mano con descubrimiento impulsado por IA: búsqueda semántica multimodal, filtrado por relevancia y etiquetado automático de imágenes con la API de Google Gemini.</p>
+          <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 2px">
+            <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.02em; color: rgba(255,255,255,0.5)">Next.js 15 · React 19 · Supabase · Gemini</p>
+            <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #34d399">[ENLACE AL REPOSITORIO]</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 04 LOGROS (variante B con fotos) -->
+    <div style="margin-top: 64px">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px">
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #34d399">04</span>
+        <span style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5)">Logros y hackathones</span>
+        <span style="flex-grow: 1; height: 1px; background: rgba(255,255,255,0.1)"></span>
+      </div>
+
+      <div style="display: flex; flex-direction: column">
+        <div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.1)">
+          <div style="display: flex; align-items: baseline; gap: 14px">
+            <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 40px; font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: #34d399">1.º</p>
+            <div style="display: flex; flex-direction: column; gap: 4px">
+              <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 20px; font-weight: 500; letter-spacing: -0.03em">Poli-Hacks</p>
+              <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">UPIITA-IPN · 2025</p>
+            </div>
+          </div>
+          <div style="height: 190px; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden">
+            <img src="polihacks.jpg" alt="Premiación de Poli-Hacks en UPIITA" style="width: 100%; height: 100%; object-fit: cover; object-position: center 34%; display: block">
+          </div>
+          <p style="font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.7); text-wrap: pretty">Primer lugar con Try-On, representando a la UAEMéx.</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.1)">
+          <div style="display: flex; align-items: baseline; gap: 14px">
+            <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 40px; font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: #34d399">2.º</p>
+            <div style="display: flex; flex-direction: column; gap: 4px">
+              <p style="font-family: 'Outfit', system-ui, sans-serif; font-size: 20px; font-weight: 500; letter-spacing: -0.03em">U-Hacks</p>
+              <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: rgba(255,255,255,0.5)">UPIITA-IPN · 2026</p>
+            </div>
+          </div>
+          <div style="height: 190px; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden">
+            <img src="uhacks.jpg" alt="Equipo de U-Hacks con los trofeos de segundo lugar" style="width: 100%; height: 100%; object-fit: cover; object-position: center 44%; display: block">
+          </div>
+          <p style="font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.7); text-wrap: pretty">Segundo lugar con Semilla, representando a la UAEMéx.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 20px; margin-top: 64px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.1)">
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px">
+        <span style="color: rgba(255,255,255,0.5)">Enlaces</span>
+        <a href="https://github.com/RogelioZu">GitHub</a>
+        <a href="https://www.linkedin.com/in/rogelio-zuriaga-reza-0484aa38b/">LinkedIn</a>
+      </div>
+      <p style="font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: rgba(255,255,255,0.5)">© 2026 · Hecho con Next.js</p>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":390,"height":4300}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "title": "Página completa · escritorio",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 3900
+    },
+    {
+      "file": "Movil.dc.html",
+      "title": "Teléfono · 390",
+      "x": 1560,
+      "y": 0,
+      "w": 390,
+      "h": 4300
+    },
+    {
+      "file": "Tipografia.dc.html",
+      "title": "Tipografía y color",
+      "x": 2070,
+      "y": 0,
+      "w": 880,
+      "h": 1180
+    },
+    {
+      "file": "Navegacion.dc.html",
+      "title": "Barra de navegación · estados",
+      "x": 2070,
+      "y": 1300,
+      "w": 1440,
+      "h": 720
+    }
+  ],
+  "annotations": [
+    {
+      "id": "que-cambia",
+      "x": -340,
+      "y": 0,
+      "w": 280,
+      "text": "Qué cambia\n\nMisma paleta, mismo shader. Tipografía ahora en Inter con Inter Tight en los títulos.\n\n· Barra con anclas arriba\n· 02 Experiencia y liderazgo (IEEE), en variante B: foto a todo el ancho\n· 04 Logros y hackathones, en variante B: registro sin fotos\n· Resumen recortado a dos frases\n· Stack con Next.js, React, Supabase, JavaFX y Azure\n· La línea de disponibilidad por fin visible"
+    },
+    {
+      "id": "datos-pendientes",
+      "x": -340,
+      "y": 600,
+      "w": 280,
+      "text": "Faltan tus datos\n\nLo marcado en verde entre corchetes es lo único que no pude sacar del proyecto:\n\n· [DESDE — HASTA] del cargo en el IEEE\n· [ENLACE AL REPOSITORIO] de Semilla y Try-On\n\nLas capturas de ambos proyectos ya son las que subiste."
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

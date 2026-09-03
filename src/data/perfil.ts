@@ -5,12 +5,9 @@ export const perfil = {
   nombre: "Angel Rogelio Zuriaga Reza",
   // Textos que rotan con el efecto gooey en la portada
   nombreAnimado: ["Rogelio Zuriaga", "Computer Engineer"],
-  rol: "Ingeniería en Computación · Backend",
-  disponibilidad: "Disponible para prácticas profesionales",
+  rol: "Ingeniería en Computación",
   resumen:
-    "Hola, mi nombre es Angel Rogelio Zuriaga Reza. Soy un apasionado de la tecnología y la innovación, actualmente cursando la carrera de Ingeniería en Computación en la Universidad Autónoma del Estado de México (UAEMEX). Además, tengo el honor de desempeñarme como vicepresidente de la rama estudiantil del IEEE en mi universidad, un espacio donde busco impulsar el trabajo en equipo y el desarrollo tecnológico. He participado en diversos Hackathones donde trabajando en conjunto y orgullosamente representando a mi universidad he obtenido puestos destacados.",
-  correo: "rogeliozuriaga992@gmail.com",
-  telefono: "+52 729 358 1121",
+    "Estudiante de Ingeniería en Computación en la UAEMéx, enfocado en desarrollo backend: arquitectura orientada a objetos, bases de datos relacionales y sistemas pensados para el uso real. Me interesa el punto donde el software bien estructurado deja de ser un ejercicio y se vuelve una herramienta que alguien usa todos los días.",
   ubicacion: "Toluca, México",
   // Ruta de tu foto dentro de /public, p. ej. "/img/perfil.jpg"
   foto: "/img/roger.jpeg" as string | null,
@@ -21,12 +18,20 @@ export const enlaces = {
   linkedin: "https://www.linkedin.com/in/rogelio-zuriaga-reza-0484aa38b/",
 };
 
+// Anclas de la barra de navegación. El id debe existir como id de sección.
+export const navegacion = [
+  { id: "trayectoria", etiqueta: "Trayectoria" },
+  { id: "experiencia", etiqueta: "Experiencia" },
+  { id: "proyectos", etiqueta: "Proyectos" },
+  { id: "logros", etiqueta: "Logros" },
+];
+
 export type Proyecto = {
   nombre: string;
   descripcion: string;
   etiquetas: string[];
   enlace: string | null;
-  // Ruta de una captura dentro de /public, p. ej. "/img/semilla.png"
+  // Ruta de una captura dentro de /public, p. ej. "/img/proyectos/semilla.jpg"
   imagen: string | null;
   anio: string;
   logro?: string;
@@ -39,7 +44,7 @@ export const proyectos: Proyecto[] = [
       "Plataforma educativa con IA para telesecundarias mexicanas sobre stack de Microsoft Azure. Retroalimentación por pregunta con Azure OpenAI (GPT-4o) que nombra la confusión del alumno e invita a reintentar sin penalizar el error, y seguridad a nivel de fila para datos sensibles (CURP, RFC) en cuatro roles de usuario.",
     etiquetas: ["TypeScript", "Azure", "GPT-4o"],
     enlace: null,
-    imagen: null,
+    imagen: "/img/proyectos/semilla.jpg",
     anio: "2026",
     logro: "2.º lugar · U-Hacks, UPIITA-IPN",
   },
@@ -49,38 +54,9 @@ export const proyectos: Proyecto[] = [
       "Marketplace de moda de segunda mano con descubrimiento impulsado por IA: búsqueda semántica multimodal, filtrado por relevancia y etiquetado automático de imágenes con la API de Google Gemini.",
     etiquetas: ["Next.js 15", "React 19", "Supabase", "Gemini"],
     enlace: null,
-    imagen: null,
+    imagen: "/img/proyectos/try-on.jpg",
     anio: "2025",
     logro: "1.er lugar · Poli-Hacks, UPIITA-IPN",
-  },
-  {
-    nombre: "Gestión Académica Universitaria",
-    descripcion:
-      "Sistema de control escolar con arquitectura MVC estricta en Java y JavaFX, capa de persistencia robusta sobre PostgreSQL aplicando POO avanzada (interfaces, abstracción) y trabajo en equipo coordinado con Git y GitHub.",
-    etiquetas: ["Java", "JavaFX", "PostgreSQL"],
-    enlace: null,
-    imagen: null,
-    anio: "2025",
-    logro: "Facultad de Ingeniería · UAEMéx",
-  },
-];
-
-export const habilidades: { grupo: string; elementos: string[] }[] = [
-  {
-    grupo: "Lenguajes",
-    elementos: ["Java", "Python", "TypeScript", "JavaScript"],
-  },
-  {
-    grupo: "Bases de datos",
-    elementos: ["PostgreSQL"],
-  },
-  {
-    grupo: "Herramientas",
-    elementos: ["Linux", "Git y GitHub", "Claude Code", "Google Antigravity", "Gemini CLI"],
-  },
-  {
-    grupo: "Idiomas",
-    elementos: ["Español (nativo)", "Inglés (B1)"],
   },
 ];
 
@@ -89,6 +65,8 @@ export type Hito = {
   titulo: string;
   lugar: string;
   detalle: string;
+  // Escudo de la institución, opcional
+  logo?: string | null;
 };
 
 export const trayectoria: Hito[] = [
@@ -98,6 +76,7 @@ export const trayectoria: Hito[] = [
     lugar: "Universidad Autónoma del Estado de México · Toluca",
     detalle:
       "Graduación esperada en 2028. Enfoque en desarrollo backend, programación orientada a objetos y patrones de diseño.",
+    logo: "/img/uaemex.png",
   },
   {
     periodo: "2020 — 2023",
@@ -105,5 +84,53 @@ export const trayectoria: Hito[] = [
     lugar: "CBT No. 4 Toluca",
     detalle:
       "Formación técnica en informática: fundamentos de programación, redes y soporte.",
+    logo: null,
+  },
+];
+
+export type Experiencia = {
+  // Sustituye por el periodo real, p. ej. "2025 — Presente"
+  periodo: string;
+  rol: string;
+  lugar: string;
+  detalle: string;
+  imagen: string | null;
+  pieDeFoto: string;
+};
+
+export const experiencia: Experiencia[] = [
+  {
+    periodo: "[DESDE — HASTA]",
+    rol: "Vicepresidente de la Rama Estudiantil IEEE",
+    lugar: "Universidad Autónoma del Estado de México",
+    detalle:
+      "Un espacio para impulsar el trabajo en equipo y el desarrollo tecnológico dentro de la facultad, y para acercar a más estudiantes a la comunidad técnica que hay alrededor del IEEE.",
+    imagen: "/img/ieee.jpg",
+    pieDeFoto: "Encuentro con la rama estudiantil de UAM Lerma.",
+  },
+];
+
+export type Logro = {
+  posicion: string;
+  evento: string;
+  sede: string;
+  detalle: string;
+  imagen: string | null;
+};
+
+export const logros: Logro[] = [
+  {
+    posicion: "1.º",
+    evento: "Poli-Hacks",
+    sede: "UPIITA-IPN · 2025",
+    detalle: "Primer lugar con Try-On, representando a la UAEMéx.",
+    imagen: "/img/logros/poli-hacks.jpg",
+  },
+  {
+    posicion: "2.º",
+    evento: "U-Hacks",
+    sede: "UPIITA-IPN · 2026",
+    detalle: "Segundo lugar con Semilla, representando a la UAEMéx.",
+    imagen: "/img/logros/u-hacks.jpg",
   },
 ];
